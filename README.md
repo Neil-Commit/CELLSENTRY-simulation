@@ -1,4 +1,20 @@
-# CellSentry PH
+<div align="center">
+
+
+<img width="1920" height="720" alt="logo-cs2" src="https://github.com/user-attachments/assets/01cd1667-3180-4baa-828e-2e7bbbb64b02" />
+
+<h2>NCR REGIONAL FINALIST<br><sub>Philippine Startup Challenge XI</sub></h3>
+
+<h3>TOP 15 out of 109 entries</h3>
+
+![PSC XI](https://img.shields.io/badge/PSC_XI-NCR_Regionals-0038A8?style=for-the-badge)
+![Top 15](https://img.shields.io/badge/Top_15-of_109_Entries-FFB300?style=for-the-badge)
+
+**Team S.I.M.P.s · FEU Institute of Technology**
+
+</div>
+
+---
 
 **When one network fails, public service stays online.**
 
@@ -7,10 +23,6 @@ A concept for keeping disaster-critical local government sites connected using t
 **[Open the live simulation](https://cellcentry-simulation.vercel.app/)**
 
 <img width="1920" height="1080" alt="Simulation screenshot" src="https://github.com/user-attachments/assets/1922745c-2f65-47f7-b368-51b5ecee00f1" />
-
-## Achievement
-
-**Team S.I.M.P.s** was selected as one of **15 qualifiers** for the **Philippine Startup Challenge XI (PSC XI) NCR Regional Competition**, out of 109 entries.
 
 ## Features
 
